@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stratosphere Cloud | Next-Gen Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        cloud: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #e0f2fe, transparent),
+                        radial-gradient(circle at bottom left, #f0f9ff, transparent);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="bg-cloud-600 p-2 rounded-lg">
+                        <i class="fas fa-cloud text-white text-xl"></i>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight text-cloud-900 uppercase">Stratosphere</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#features" class="hover:text-cloud-600 transition-colors">Features</a>
+                    <a href="#infrastructure" class="hover:text-cloud-600 transition-colors">Global Network</a>
+                    <a href="#pricing" class="hover:text-cloud-600 transition-colors">Pricing</a>
+                    <a href="#docs" class="hover:text-cloud-600 transition-colors">Developers</a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <button class="text-sm font-medium text-slate-600 hidden sm:block hover:text-slate-900">Sign In</button>
+                    <button class="bg-cloud-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-cloud-700 transition-all shadow-md hover:shadow-lg">
+                        Start Free
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <h1 class="text-5xl lg:text-7xl font-extrabold text-slate-900 tracking-tight leading-tight mb-6">
+                    Deploy your code in <span class="text-cloud-600">seconds</span>, not hours.
+                </h1>
+                <p class="text-lg lg:text-xl text-slate-600 mb-10 leading-relaxed">
+                    The world's most developer-centric cloud platform. Elastic infrastructure, managed databases, and global edge delivery built for scale.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#" class="bg-cloud-600 text-white px-8 py-4 rounded-xl text-lg font-bold hover:bg-cloud-700 transition-all shadow-xl flex items-center justify-center gap-2">
+                        Get Started with $200 Credit <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-xl text-lg font-bold hover:bg-slate-50 transition-all shadow-sm flex items-center justify-center gap-2">
+                        View Documentation
+                    </a>
+                </div>
+                <div class="mt-12 flex items-center justify-center gap-8 grayscale opacity-50 overflow-hidden whitespace-nowrap">
+                    <span class="font-bold text-xl italic text-slate-400 uppercase">TechCorp</span>
+                    <span class="font-bold text-xl italic text-slate-400 uppercase">GlobalScale</span>
+                    <span class="font-bold text-xl italic text-slate-400 uppercase">FastDev</span>
+                    <span class="font-bold text-xl italic text-slate-400 uppercase">Nexa</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative abstract shape -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-cloud-100 rounded-full blur-3xl opacity-50"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-blue-100 rounded-full blur-3xl opacity-50"></div>
+    </header>
+
+    <section id="features" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-cloud-600 font-bold uppercase tracking-widest text-sm mb-3">Capabilities</h2>
+                <p class="text-3xl lg:text-4xl font-bold text-slate-900">Everything you need to build at scale</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="p-8 border border-slate-100 rounded-3xl hover:border-cloud-200 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-cloud-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-cloud-600 transition-colors">
+                        <i class="fas fa-microchip text-cloud-600 text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-900">Compute Engines</h3>
+                    <p class="text-slate-600 leading-relaxed">High-performance virtual machines with dedicated vCPUs and lightning-fast local NVMe storage.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 border border-slate-100 rounded-3xl hover:border-cloud-200 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-cloud-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-cloud-600 transition-colors">
+                        <i class="fas fa-database text-cloud-600 text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-900">Managed DB</h3>
+                    <p class="text-slate-600 leading-relaxed">Fully managed PostgreSQL, MySQL, and Redis with automatic scaling and daily backups built-in.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 border border-slate-100 rounded-3xl hover:border-cloud-200 hover:shadow-xl transition-all group">
+                    <div class="w-14 h-14 bg-cloud-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-cloud-600 transition-colors">
+                        <i class="fas fa-shield-halved text-cloud-600 text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-900">Cloud Shield</h3>
+                    <p class="text-slate-600 leading-relaxed">Enterprise-grade DDoS protection and automated firewall rules to keep your infrastructure secure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="infrastructure" class="py-24 bg-slate-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <h2 class="text-cloud-400 font-bold uppercase tracking-widest text-sm mb-3">Global Infrastructure</h2>
+                    <h3 class="text-4xl lg:text-5xl font-bold mb-8 leading-tight">Low latency, <br>wherever you are.</h3>
+                    <p class="text-slate-400 text-lg mb-8">
+                        Our network spans 25 regions and 80+ points of presence worldwide. Deliver content to your users at the edge with sub-10ms latency.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-cloud-500"></i>
+                            <span>Tier-1 Carrier Peering</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-cloud-500"></i>
+                            <span>99.99% Uptime SLA</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-cloud-500"></i>
+                            <span>Automated Global Failover</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <!-- Placeholder for Map Visualization -->
+                    <div class="bg-slate-800 rounded-3xl p-4 border border-slate-700 shadow-2xl overflow-hidden">
+                         <img src="https://placehold.co/800x600/0c4a6e/ffffff?text=Global+Node+Network+Visualization" alt="Network Map" class="rounded-2xl w-full" onerror="this.src='https://via.placeholder.com/800x600?text=Network+Map+Not+Found'">
+                    </div>
+                    <div class="absolute -top-4 -right-4 bg-cloud-600 px-6 py-4 rounded-2xl shadow-lg">
+                        <span class="block text-2xl font-bold">25+</span>
+                        <span class="text-xs uppercase text-cloud-100 font-bold">Global Regions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-4xl font-bold text-slate-900 mb-4">Simple, predictable pricing</h2>
+            <p class="text-slate-600 mb-12">No hidden fees. Pay only for what you use.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Plan 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 hover:shadow-xl transition-all text-left">
+                    <h4 class="text-lg font-bold mb-2">Sandbox</h4>
+                    <p class="text-slate-500 text-sm mb-6">Perfect for side projects</p>
+                    <div class="flex items-baseline gap-1 mb-6">
+                        <span class="text-4xl font-bold">$0</span>
+                        <span class="text-slate-400">/mo</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-sm">
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 1 Shared vCPU</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 512MB RAM</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 10GB SSD Storage</li>
+                        <li class="text-slate-400"><i class="fas fa-times mr-2"></i> Automatic Backups</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl border border-cloud-600 text-cloud-600 font-bold hover:bg-cloud-50 transition-colors">Choose Sandbox</button>
+                </div>
+
+                <!-- Plan 2 (Featured) -->
+                <div class="bg-white p-8 rounded-3xl border-2 border-cloud-600 shadow-2xl text-left relative transform scale-105 z-10">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-cloud-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase">Most Popular</div>
+                    <h4 class="text-lg font-bold mb-2">Pro Dev</h4>
+                    <p class="text-slate-500 text-sm mb-6">For scaling applications</p>
+                    <div class="flex items-baseline gap-1 mb-6">
+                        <span class="text-4xl font-bold">$24</span>
+                        <span class="text-slate-400">/mo</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-sm">
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 2 Dedicated vCPUs</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 4GB RAM</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 80GB NVMe Storage</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> Weekly Backups</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl bg-cloud-600 text-white font-bold hover:bg-cloud-700 transition-colors shadow-lg">Choose Pro</button>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 hover:shadow-xl transition-all text-left">
+                    <h4 class="text-lg font-bold mb-2">Enterprise</h4>
+                    <p class="text-slate-500 text-sm mb-6">Mission critical systems</p>
+                    <div class="flex items-baseline gap-1 mb-6">
+                        <span class="text-4xl font-bold">Custom</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-sm">
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> Up to 64 vCPUs</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> Custom RAM Allocation</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 2TB+ Storage</li>
+                        <li><i class="fas fa-check text-cloud-600 mr-2"></i> 24/7 Dedicated Support</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl border border-slate-900 text-slate-900 font-bold hover:bg-slate-50 transition-colors">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-slate-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
+                <div class="col-span-2 lg:col-span-2">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="bg-cloud-600 p-1.5 rounded-md">
+                            <i class="fas fa-cloud text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold text-cloud-900 uppercase">Stratosphere</span>
+                    </div>
+                    <p class="text-slate-500 max-w-xs mb-6">
+                        Providing the tools developers need to build, deploy, and scale the next generation of web applications.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-slate-400 hover:text-cloud-600 transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-cloud-600 transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-cloud-600 transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-4 text-slate-900">Product</h5>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li><a href="#" class="hover:text-cloud-600">Compute</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Storage</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Networking</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Databases</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold mb-4 text-slate-900">Resources</h5>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li><a href="#" class="hover:text-cloud-600">Documentation</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Community</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Status Page</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">API Reference</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold mb-4 text-slate-900">Company</h5>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li><a href="#" class="hover:text-cloud-600">About Us</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Careers</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-cloud-600">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-400">
+                <p>&copy; 2026 Stratosphere Cloud Computing Inc. Built for the modern web.</p>
+                <div class="flex items-center gap-4">
+                    <span>English (US)</span>
+                    <span class="w-1 h-1 bg-slate-200 rounded-full"></span>
+                    <span>System Status: <span class="text-green-500 font-medium">All Systems Operational</span></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll behavior for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
